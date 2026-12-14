@@ -1,4 +1,4 @@
-# 🛒 Black Friday Mall Chaos Simulator (CS313 AI Project)
+# 🛒 Black Friday Mall Chaos Simulator 
 
 An interactive 2D retail crowd and checkout queue simulation built with Python (`pygame-ce`) that compares **Traditional Blind Headcount Queuing** against an **AI-Driven Smart Routing & Resource Allocation System**.
 
