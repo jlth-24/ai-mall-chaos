@@ -22,9 +22,6 @@ During peak shopping hours (such as Black Friday), customers typically join the 
 | **`Click Cashier`** | Simulate a sudden **Cashier Breakdown / Fix** |
 | **`R`** | Reset the simulation |
 
-## 📊 Benchmark Results
-![Benchmark Comparison](benchmark_chart.png)
-
 ## 🚀 How to Run
 ```bash
 pip install pygame-ce
